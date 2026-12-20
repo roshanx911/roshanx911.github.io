@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: page
 title: Google-Site
 url: https://sites.google.com/view/roshanx911/
 - external: true
