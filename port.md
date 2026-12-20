@@ -1,5 +1,5 @@
 ---
-layout: default
-title: Site
-permalink: /portfolio/
+-layout: default
+-title: Site
+-permalink: /portfolio/
 ---
