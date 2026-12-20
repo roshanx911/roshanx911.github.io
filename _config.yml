@@ -36,7 +36,6 @@ header_pages:
 minima:
   skin: classic
   social_links:
-    google: roshanx911
     twitter: roshanx911
     facebook: roshanx911
     github: roshanx911
@@ -44,7 +43,6 @@ minima:
 #    stackoverflow: "14033303"
 #  social_links:
 #    - { platform: rss, user_url: "/feed.xml" }
-#    - { platform: google, user_url: "https://sites.google.com/view/roshanx911/" }
 #    - { platform: facebook, user_url: "https://www.facebook.com/roshanx911/" }
 #    - { platform: github, user_url: "https://github.com/roshanx911/" }
 #    - { platform: stackoverflow, user_url: "https://stackoverflow.com/users/14033303/" }    
